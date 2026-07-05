@@ -1,0 +1,271 @@
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#FFD700">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJ Holidays</title>
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+</head>
+
+<nav>
+    <img src="images/logo.png" alt="AJ Logo" class="logo">
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <div class="overlay">
+
+        <img src="images/logo.png" class="hero-logo" alt="AJ Logo">
+
+        <div class="hero-buttons">
+            <a href="#booking" class="btn">Book Now</a>
+            <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="stats-section">
+
+  <div class="stat-box">
+    <h2>500+</h2>
+    <p>Happy Customers</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>50+</h2>
+    <p>Destinations</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>5+</h2>
+    <p>Years Experience</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>24/7</h2>
+    <p>Support</p>
+  </div>
+
+</section>
+
+<section id="packages">
+  <h2>Our Tour Packages</h2>
+
+  <div class="package-container">
+
+    <div class="package">
+      <h3>🌴 South India Tour</h3>
+      <p>3 Days / 2 Nights</p>
+      <p>₹5,999 per person</p>
+      <button onclick="bookPackage('South India Tour')">Book Now</button>
+    </div>
+
+    <div class="package">
+      <h3>🏔️ Ooty Hill Station</h3>
+      <p>2 Days / 1 Night</p>
+      <p>₹3,499 per person</p>
+      <button onclick="bookPackage('Ooty Hill Station')">Book Now</button>
+    </div>
+
+    <div class="package">
+      <h3>🌊 Kerala Backwaters</h3>
+      <p>4 Days / 3 Nights</p>
+      <p>₹8,999 per person</p>
+      <button onclick="bookPackage('Kerala Backwaters')">Book Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="packages" class="packages">
+
+    <h2>Popular Tour Packages</h2>
+
+    <div class="package-container">
+
+        <div class="package-card">
+            <h3>Ooty Tour</h3>
+            <p>3 Days / 2 Nights</p>
+        </div>
+
+        <div class="package-card">
+            <h3>Kodaikanal Tour</h3>
+            <p>2 Days / 1 Night</p>
+        </div>
+
+        <div class="package-card">
+            <h3>Goa Tour</h3>
+            <p>4 Days / 3 Nights</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="gallery">
+
+    <h2>Top Destinations</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-card">
+            <h3>Ooty</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Kodaikanal</h3>
+          </div>
+
+        <div class="gallery-card">
+            <h3>Kerala</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Kanniyakumari</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Yercaud</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Kochin</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Munnar</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Kuttralam</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Kolli Hills</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Pondicherry</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Bangalore</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Mysore</h3>
+        </div>
+
+        <div class="gallery-card">
+            <h3>Thanjavur</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="booking">
+  <h2>Book Your Trip</h2>
+
+  <h1>AJ Holidays</h1>
+
+  <form id="bookingForm">
+    <input id="name" placeholder="Name" required>
+    <input id="phone" placeholder="Phone" required>
+    <input id="destination" placeholder="Destination" required>
+    <input id="numberofpeople" placeholder="Number of People" required>
+    <input id="date" type="date" required>
+    <button type="submit">Submit Booking</button>
+  </form>
+
+  <button onclick="payNow()">Pay Now</button>
+</section>
+
+<section id="reviews">
+  <h2>Customer Reviews</h2>
+
+  <div class="review">
+    <p>⭐️⭐️⭐️⭐️⭐️</p>
+    <p>"Excellent service and very affordable packages!"</p>
+    <h4>- Ravi</h4>
+  </div>
+
+  <div class="review">
+    <p>⭐️⭐️⭐️⭐️⭐️</p>
+    <p>"Very comfortable travel experience. Highly recommended."</p>
+    <h4>- Priya</h4>
+  </div>
+</section>
+
+</script>
+
+<section class="gallery">
+<h2>Travel Memories</h2>
+<div class="gallery-grid">
+  <img src="images/gallery1.jpg">
+  <img src="images/gallery2.jpg">
+  <img src="images/gallery3.jpg">
+  <img src="images/gallery4.jpg">
+  <img src="images/gallery5.jpg">
+  <img src="images/gallery6.jpg">
+</div>
+</section>
+
+<div id="loader">
+  <h1>AJ Holidays</h1>
+</div>
+
+<section id="services">
+<h2 style=margin:10px;>Our Services</h2>
+<ul style=margin:20px>
+  <li>🚌 Tourist Bus Booking</li>
+  <li>✈️ Holiday Packages</li>
+  <li>🏨 Hotel Arrangements</li>
+  <li>🚖 Cab Services</li>
+  <li>👨‍👩‍👧‍👦 Family Tours</li>
+  </ulcenter>
+</ul>
+</section>
+
+</body>
+</html>
+
+<section id="contact" class="contact">
+    <h2>Contact AJ Holidays</h2>
+    <p>📞 +91 9786232860</p>
+    <p>📧 ajholidaysnkl@gmail.com</p>
+    <p>📍 Namakkal, Tamil Nadu</p>
+</section>
+
+<footer style="display:flex; align-items:center; justify-content:flex-start; gap:15px; padding:20px; width:100%; text-align:left;">
+    <img src="images/logo.png" class="hero-logo" alt="AJ Holidays logo with a sunrise above mountains and a winding road, compass detail, text AJ Holidays and The Distance You Travel The Distance You Explore, conveying adventurous travel and exploration" style="max-width:80px; width:auto; height:auto;">
+    <div>
+        <h3 style="margin:0;">AJ Holidays</h3>
+        <p style="margin:5px 0 0;">
+            Luxury Journeys • Comfortable Travel • Memorable Experiences
+        </p>
+        <p style="margin:5px 0 0;">© 2026 All Rights Reserved</p>
+    </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919786232860" target="_blank">
+  💬 Chat on WhatsApp
+</a>
+
